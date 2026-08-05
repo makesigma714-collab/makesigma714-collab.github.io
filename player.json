@@ -1,0 +1,62 @@
+{
+  "ruffleUrl": "https://unpkg.com/@ruffle-rs/ruffle",
+  "player": {
+    "color": "#0735de",
+    "autoplay": false,
+    "normal": {
+      "width": 425,
+      "height": 350
+    },
+    "compact": {
+      "width": 300,
+      "height": 250
+    }
+  },
+  "video": {
+    "id": "base64here",
+    "title": "test video",
+    "author": "test",
+    "duration": 10,
+    "source": "media/example.flv",
+    "poster": "media/example.jpg",
+    "watchUrl": "index.html",
+    "views": 67,
+    "rating": 4.5
+  },
+  "endScreen": {
+    "enabled": true,
+    "autoplayNext": false,
+    "videos": [
+      {
+        "id": "related0001",
+        "title": "next1",
+        "author": "test",
+        "duration": 10,
+        "poster": "media/example.jpg",
+        "watchUrl": "index.html?video=related0001",
+        "views": 842,
+        "rating": 4.0
+      },
+      {
+        "id": "related0002",
+        "title": "next2",
+        "author": "test",
+        "duration": 10,
+        "poster": "media/example.jpg",
+        "watchUrl": "index.html?video=related0002",
+        "views": 315,
+        "rating": 5.0
+      },
+      {
+        "id": "related0003",
+        "title": "next3",
+        "author": "test",
+        "duration": 10,
+        "poster": "media/example.jpg",
+        "watchUrl": "embed.html?variant=compact",
+        "views": 154,
+        "rating": 3.5
+      }
+    ]
+  }
+}
